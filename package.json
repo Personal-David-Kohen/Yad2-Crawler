@@ -1,0 +1,23 @@
+{
+  "name": "yad2-crawler",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "nest start",
+    "dev": "nest start --watch"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@nestjs/cli": "^11.0.10",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "playwright": "^1.55.0"
+  },
+  "devDependencies": {
+    "@types/node-telegram-bot-api": "^0.64.10"
+  }
+}
